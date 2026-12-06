@@ -1,0 +1,10 @@
+{
+  "title": "立体迷宫空战 · Three.js Descent",
+  "upstream": "mrdoob/three-descent",
+  "upstreamRevision": "e8570178df232cdc8e96d923c2fc2c760e67964a",
+  "status": "project-information",
+  "site": "https://wangxp7.github.io/GoodCase-Three-Descent/",
+  "license": "https://github.com/mrdoob/three-descent/blob/e8570178df232cdc8e96d923c2fc2c760e67964a/README.md",
+  "sourceSnapshot": "https://github.com/WangXP7/GoodCase.xAI/tree/threejs-source/threejs-descent",
+  "releaseRequirements": "确认可发行数据，或实现由访客在本机选取合法持有的数据文件；验证关卡启动和飞船操控。"
+}
